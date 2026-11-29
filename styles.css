@@ -301,3 +301,24 @@ footer a:hover {
         font-size: 2rem;
     }
 }
+.partner-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.partner-table th,
+.partner-table td {
+    border: 2px solid var(--primary);
+    padding: 1rem;
+    text-align: left;
+}
+
+.partner-table th {
+    background-color: var(--primary);
+    color: white;
+}
+
+.partner-table tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
