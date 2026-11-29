@@ -8,7 +8,6 @@
     --secondary: #ca9212;
     --accent: #b36205;
 }
-
 /* Base Styles */
 
 * {
@@ -48,7 +47,6 @@ header {
 
 .site-title {
     font-size: 2rem;
-    color: var(--primary);
 }
 
 /* Navigation */
@@ -60,23 +58,21 @@ header {
 }
 
 .main-nav a {
-    color: var(--text);
+    color: var(--text);    
     text-decoration: none;
     font-size: 1.1rem;
-    font-weight: bold;
 }
 
 .main-nav a:hover {
     color: var(--primary);
 }
-
 .main-nav li:not(:last-child)::after {
     content: "|";
     margin-left: 1rem;
     color: var(--secondary);
 }
 
-/* Hero Section */
+/* Hero */
 
 .hero {
     width: 90%;
@@ -96,19 +92,11 @@ header {
 
 .hero-image img {
     width: 100%;
-    max-width: 450px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
+    border: 2px solid #000;
 }
 
 .hero-content h2 {
     font-size: 3rem;
-    margin-bottom: 1.5rem;
-}
-
-.hero-content p {
-    font-size: 1.1rem;
     margin-bottom: 1.5rem;
 }
 
@@ -126,13 +114,11 @@ header {
     color: white;
     text-decoration: none;
     border-radius: 5px;
-    transition: background-color 0.3s ease;
+    transition: background-color .3s ease;
 }
-
 .btn:hover {
     background-color: var(--accent);
 }
-
 /* Sections */
 
 section {
@@ -155,11 +141,6 @@ section h2 {
     padding-top: 1rem;
 }
 
-.ecosystem > p {
-    text-align: center;
-    margin-bottom: 2rem;
-}
-
 .card-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -171,11 +152,6 @@ section h2 {
     background-color: #ffffff;
     padding: 1rem;
     text-align: center;
-    transition: transform 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-3px);
 }
 
 .card img {
@@ -186,13 +162,8 @@ section h2 {
 
 .card h3 {
     color: var(--text);
-    font-size: 1.6rem;
+    font-size: 1.8rem;
 }
-
-.card p {
-    margin-top: 1rem;
-}
-
 .card a {
     text-decoration: none;
     color: var(--text);
@@ -201,6 +172,11 @@ section h2 {
 
 .card a:hover h3 {
     color: var(--primary);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
 }
 
 /* STEAM and Activities */
@@ -218,16 +194,10 @@ section h2 {
     text-align: center;
 }
 
-.panel img,
-.panel video {
+.panel img {
     width: 100%;
     border: 2px solid #000;
-    border-radius: 5px;
     margin-bottom: 1rem;
-}
-
-.panel p {
-    margin-top: 1rem;
 }
 
 .activity-list {
@@ -236,7 +206,7 @@ section h2 {
 }
 
 .activity-list li {
-    font-size: 1.4rem;
+    font-size: 2rem;
     font-weight: bold;
     margin-bottom: 1rem;
 }
@@ -257,9 +227,8 @@ section h2 {
 }
 
 .cta p {
-    font-size: 1.2rem;
-    max-width: 800px;
-    margin: 0 auto 1.5rem auto;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
 }
 
 /* Footer */
@@ -286,8 +255,14 @@ footer a:hover {
 
 @media (max-width: 900px) {
 
-    .hero-grid,
-    .split-grid,
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .split-grid {
+        grid-template-columns: 1fr;
+    }
+
     .card-grid {
         grid-template-columns: 1fr;
     }
@@ -295,19 +270,6 @@ footer a:hover {
     .nav-wrapper {
         flex-direction: column;
         gap: 1rem;
-    }
-
-    .hero-content h2 {
-        font-size: 2.25rem;
-        text-align: center;
-    }
-
-    .hero-content p {
-        text-align: center;
-    }
-
-    .hero-buttons {
-        justify-content: center;
     }
 }
 
@@ -332,7 +294,7 @@ footer a:hover {
     }
 
     .activity-list li {
-        font-size: 1.2rem;
+        font-size: 1.5rem;
     }
 
     .cta h2 {
