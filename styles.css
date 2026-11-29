@@ -322,3 +322,27 @@ footer a:hover {
 .partner-table tr:nth-child(even) {
     background-color: #f5f5f5;
 }
+
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+form p {
+    margin-bottom: 1rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--primary);
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
