@@ -104,7 +104,8 @@ header {
 
 .hero-content h2 {
     font-size: 3rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
 }
 
 .hero-content p {
