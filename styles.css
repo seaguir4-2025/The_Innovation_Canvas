@@ -78,13 +78,13 @@ header {
 /* Hero */
 
 .hero {
+    background-color: #eef5fc;
     width: 90%;
     max-width: 1200px;
     margin: 2rem auto;
     padding: 1.5rem;
     border: 2px solid var(--primary);
-    border-radius: 10px;
-    background-color: #eef5fc;
+    border-radius: 10px;    
 }
 
 .hero-grid {
