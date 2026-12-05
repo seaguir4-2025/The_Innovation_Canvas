@@ -72,8 +72,12 @@ header {
     color: var(--secondary);
 }
 .main-nav .active{
-     color: var(--primary);
+     color: white;
+     background-color: var(--primary);
+     padding: 0.4rem 0.8rem;
+     border-radius: 5px
      font-weight: bold;
+     text-decoration: underline;
 }
 /* Hero */
 
