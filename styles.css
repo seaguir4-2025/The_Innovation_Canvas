@@ -260,7 +260,12 @@ footer a {
 footer a:hover {
     color: var(--secondary);
 }
-
+footer p {
+    margin-bottom: 0.5rem;
+}
+footer p: last-child {
+    margin-bottom: 0:
+}
 /* Responsive Layout */
 
 @media (max-width: 900px) {
