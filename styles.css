@@ -71,7 +71,10 @@ header {
     margin-left: 1rem;
     color: var(--secondary);
 }
-
+.main-nav .active{
+     color: var(--primary);
+     font-weight: bold;
+}
 /* Hero */
 
 .hero {
