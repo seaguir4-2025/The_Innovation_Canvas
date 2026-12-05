@@ -80,7 +80,8 @@ header {
     margin: 2rem auto;
     padding: 1.5rem;
     border: 2px solid var(--primary);
-    background-color: #ffffff;
+    border-radius: 10px;
+    background-color: #eef5fc;
 }
 
 .hero-grid {
@@ -124,7 +125,7 @@ header {
 section {
     width: 90%;
     max-width: 1200px;
-    margin: 2rem auto;
+    margin: 3rem auto;
 }
 
 section h2 {
@@ -157,6 +158,7 @@ section h2 {
 .card img {
     width: 100%;
     border: 2px solid #000;
+    border-radius: 8px;
     margin-bottom: 1rem;
 }
 
@@ -175,8 +177,9 @@ section h2 {
 }
 
 .card:hover {
-    transform: translateY(-3px);
+    transform: translateY(-5px);
     transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
 }
 
 /* STEAM and Activities */
@@ -193,13 +196,13 @@ section h2 {
     padding: 1.5rem;
     text-align: center;
 }
-
-.panel img {
+.panel img,
+.panel video {
     width: 100%;
     border: 2px solid #000;
+    border-radius: 8px;
     margin-bottom: 1rem;
 }
-
 .activity-list {
     list-style: none;
     margin-bottom: 2rem;
