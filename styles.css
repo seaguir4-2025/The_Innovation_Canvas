@@ -257,7 +257,8 @@ section h2 {
     padding: 1rem;
     border-radius: 8px;
     font-weight: bold;
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
 }
 .resource-btn:hover {
     background-color: var(--accent);
